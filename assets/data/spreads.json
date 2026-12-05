@@ -1,0 +1,1914 @@
+{
+  "cover": {
+    "slide": 1,
+    "department": "Department Of CSE",
+    "term": "Golden Summer 222",
+    "title": "Section-F",
+    "years": "2022-2026",
+    "centerQuote": "To beyond and more",
+    "leftQuote": "The destination mattered… but the side quests made it worth it.",
+    "rightQuote": "The real gains were the friends we made along the way!",
+    "layers": {
+      "sky": "assets/img/cover/bg-sky.webp",
+      "peach": "assets/img/cover/bg-peach.webp",
+      "collage": "assets/img/cover/batch-collage.webp"
+    }
+  },
+  "signature": {
+    "slide": 2,
+    "title": "Signature",
+    "backgroundColor": "#F0F5E1"
+  },
+  "spreads": [
+    {
+      "slide": 6,
+      "chapter": 1,
+      "kind": "spread",
+      "slug": "ch-01-system-restart",
+      "title": "System Restart",
+      "subtitle": "Batch 62F Picnic · DIU",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [
+        {
+          "text": "In the world of Computer Science and Engineering, we often find ourselves lost in lines of code and the glow of monitors. This picnic was a rare and vital \"system restart\". Standing together as Batch 62F, this moment captures a break from the logic of DIU to celebrate the very human connections that make our academic journey worth it. We aren't just a cohort; we are a community that supports one another through every bug and breakthrough.",
+          "xPct": 5.11,
+          "yPct": 33.92,
+          "wPct": 89.83,
+          "hPct": 9.87
+        }
+      ],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-06/photo-01.webp",
+          "width": 1500,
+          "height": 844,
+          "isHero": true,
+          "xPct": 5.11,
+          "yPct": 3.73,
+          "wPct": 89.83,
+          "hPct": 29.32
+        },
+        {
+          "src": "assets/img/spreads/slide-06/photo-02.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 3.55,
+          "yPct": 45.01,
+          "wPct": 64.37,
+          "hPct": 21.62
+        },
+        {
+          "src": "assets/img/spreads/slide-06/photo-04.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 69.41,
+          "yPct": 45.01,
+          "wPct": 25.88,
+          "hPct": 13.71
+        },
+        {
+          "src": "assets/img/spreads/slide-06/photo-09.webp",
+          "width": 928,
+          "height": 698,
+          "isHero": false,
+          "xPct": 69.42,
+          "yPct": 60.34,
+          "wPct": 27.03,
+          "hPct": 11.66
+        },
+        {
+          "src": "assets/img/spreads/slide-06/photo-03.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 3.55,
+          "yPct": 67.62,
+          "wPct": 64.91,
+          "hPct": 17.65
+        },
+        {
+          "src": "assets/img/spreads/slide-06/photo-05.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 70.58,
+          "yPct": 73.63,
+          "wPct": 25.88,
+          "hPct": 14.89
+        },
+        {
+          "src": "assets/img/spreads/slide-06/photo-06.webp",
+          "width": 960,
+          "height": 722,
+          "isHero": false,
+          "xPct": 3.27,
+          "yPct": 86.25,
+          "wPct": 33.95,
+          "hPct": 11.0
+        },
+        {
+          "src": "assets/img/spreads/slide-06/photo-07.webp",
+          "width": 800,
+          "height": 499,
+          "isHero": false,
+          "xPct": 38.59,
+          "yPct": 86.51,
+          "wPct": 33.3,
+          "hPct": 10.81
+        },
+        {
+          "src": "assets/img/spreads/slide-06/photo-08.webp",
+          "width": 432,
+          "height": 324,
+          "isHero": false,
+          "xPct": 73.25,
+          "yPct": 89.85,
+          "wPct": 23.2,
+          "hPct": 9.61
+        }
+      ]
+    },
+    {
+      "slide": 7,
+      "chapter": 2,
+      "kind": "spread",
+      "slug": "ch-02-campus-unity",
+      "title": "Campus Unity",
+      "subtitle": "From Strangers in 2022 to Family in 2026",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [
+        {
+          "text": "From strangers in 2022 to an unbreakable bond in 2026, our journey proves that true unity takes time to grow. We may not have known each other back then, but today we stand together with trust, support, and endless memories. What started as distance turned into the strongest connection, making us the best unity in 2026.",
+          "xPct": 3.64,
+          "yPct": 30.65,
+          "wPct": 93.9,
+          "hPct": 7.91
+        }
+      ],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-07/photo-08.webp",
+          "width": 1500,
+          "height": 1125,
+          "isHero": true,
+          "xPct": 3.64,
+          "yPct": 4.03,
+          "wPct": 93.9,
+          "hPct": 25.53
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-01.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 3.43,
+          "yPct": 39.99,
+          "wPct": 44.67,
+          "hPct": 23.67
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-04.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 49.92,
+          "yPct": 39.99,
+          "wPct": 31.31,
+          "hPct": 18.85
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-09.webp",
+          "width": 461,
+          "height": 642,
+          "isHero": false,
+          "xPct": 82.99,
+          "yPct": 39.99,
+          "wPct": 15.86,
+          "hPct": 18.02
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-03.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 2.45,
+          "yPct": 65.26,
+          "wPct": 28.54,
+          "hPct": 12.71
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-05.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 31.59,
+          "yPct": 64.73,
+          "wPct": 19.01,
+          "hPct": 11.2
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-06.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 50.01,
+          "yPct": 59.84,
+          "wPct": 20.51,
+          "hPct": 9.77
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-07.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 72.43,
+          "yPct": 59.62,
+          "wPct": 25.09,
+          "hPct": 8.08
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-11.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 30.26,
+          "yPct": 76.91,
+          "wPct": 35.11,
+          "hPct": 9.59
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-14.webp",
+          "width": 847,
+          "height": 727,
+          "isHero": false,
+          "xPct": 52.33,
+          "yPct": 69.97,
+          "wPct": 11.86,
+          "hPct": 6.58
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-17.webp",
+          "width": 512,
+          "height": 362,
+          "isHero": false,
+          "xPct": 66.7,
+          "yPct": 69.97,
+          "wPct": 31.81,
+          "hPct": 16.53
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-02.webp",
+          "width": 960,
+          "height": 540,
+          "isHero": false,
+          "xPct": 2.5,
+          "yPct": 78.69,
+          "wPct": 27.25,
+          "hPct": 11.87
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-13.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 28.71,
+          "yPct": 87.48,
+          "wPct": 21.89,
+          "hPct": 11.67
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-12.webp",
+          "width": 960,
+          "height": 640,
+          "isHero": false,
+          "xPct": 51.5,
+          "yPct": 87.15,
+          "wPct": 16.22,
+          "hPct": 12.0
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-10.webp",
+          "width": 960,
+          "height": 540,
+          "isHero": false,
+          "xPct": 69.19,
+          "yPct": 88.24,
+          "wPct": 29.66,
+          "hPct": 9.35
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-16.webp",
+          "width": 960,
+          "height": 540,
+          "isHero": false,
+          "xPct": 1.03,
+          "yPct": 91.27,
+          "wPct": 13.03,
+          "hPct": 7.88
+        },
+        {
+          "src": "assets/img/spreads/slide-07/photo-15.webp",
+          "width": 960,
+          "height": 640,
+          "isHero": false,
+          "xPct": 14.81,
+          "yPct": 91.44,
+          "wPct": 12.93,
+          "hPct": 7.71
+        }
+      ]
+    },
+    {
+      "slide": 8,
+      "chapter": 3,
+      "kind": "spread",
+      "slug": "ch-03-compiling-futures",
+      "title": "Compiling Our Futures",
+      "subtitle": "Brotherhood & Collective Energy",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [
+        {
+          "text": "There is a specific kind of bond that forms when you're all \"compiling\" your futures together. This image captures that unspoken support system. Whether it’s a thumbs-up or an arm around a shoulder, it highlights a group of young men who are transitioning from being students to being colleagues and lifelong friends. It’s about the strength of the unit—the collective energy of Batch 62F in its element.",
+          "xPct": 6.26,
+          "yPct": 37.11,
+          "wPct": 87.52,
+          "hPct": 9.87
+        }
+      ],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-08/photo-01.webp",
+          "width": 1500,
+          "height": 1125,
+          "isHero": true,
+          "xPct": 6.26,
+          "yPct": 2.54,
+          "wPct": 87.52,
+          "hPct": 33.68
+        },
+        {
+          "src": "assets/img/spreads/slide-08/photo-02.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 3.07,
+          "yPct": 48.23,
+          "wPct": 31.24,
+          "hPct": 14.56
+        },
+        {
+          "src": "assets/img/spreads/slide-08/photo-03.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 36.92,
+          "yPct": 46.98,
+          "wPct": 59.55,
+          "hPct": 18.33
+        },
+        {
+          "src": "assets/img/spreads/slide-08/photo-04.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 3.09,
+          "yPct": 64.03,
+          "wPct": 26.28,
+          "hPct": 24.76
+        },
+        {
+          "src": "assets/img/spreads/slide-08/photo-05.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 32.15,
+          "yPct": 67.11,
+          "wPct": 33.35,
+          "hPct": 20.61
+        },
+        {
+          "src": "assets/img/spreads/slide-08/photo-06.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 68.27,
+          "yPct": 67.6,
+          "wPct": 28.51,
+          "hPct": 15.1
+        },
+        {
+          "src": "assets/img/spreads/slide-08/photo-08.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 21.97,
+          "yPct": 89.53,
+          "wPct": 30.63,
+          "hPct": 9.65
+        },
+        {
+          "src": "assets/img/spreads/slide-08/photo-10.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 53.62,
+          "yPct": 88.64,
+          "wPct": 12.32,
+          "hPct": 10.54
+        },
+        {
+          "src": "assets/img/spreads/slide-08/photo-09.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 66.96,
+          "yPct": 85.0,
+          "wPct": 31.13,
+          "hPct": 12.03
+        },
+        {
+          "src": "assets/img/spreads/slide-08/photo-07.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 3.09,
+          "yPct": 90.04,
+          "wPct": 16.29,
+          "hPct": 8.63
+        }
+      ]
+    },
+    {
+      "slide": 9,
+      "chapter": 4,
+      "kind": "spread",
+      "slug": "ch-04-campus-addas",
+      "title": "Bamboo Hut & Addas",
+      "subtitle": "Afternoon Snacks & Candid Hours",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-09/photo-04.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 2.8,
+          "yPct": 3.08,
+          "wPct": 42.81,
+          "hPct": 22.69
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-05.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 48.02,
+          "yPct": 3.08,
+          "wPct": 31.52,
+          "hPct": 18.44
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-06.webp",
+          "width": 540,
+          "height": 960,
+          "isHero": false,
+          "xPct": 81.94,
+          "yPct": 4.47,
+          "wPct": 15.29,
+          "hPct": 19.21
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-14.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 3.88,
+          "yPct": 28.56,
+          "wPct": 38.99,
+          "hPct": 25.27
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-02.webp",
+          "width": 922,
+          "height": 692,
+          "isHero": false,
+          "xPct": 46.24,
+          "yPct": 24.06,
+          "wPct": 35.05,
+          "hPct": 18.58
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-13.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 82.87,
+          "yPct": 26.17,
+          "wPct": 15.31,
+          "hPct": 16.47
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-08.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 46.55,
+          "yPct": 43.56,
+          "wPct": 20.05,
+          "hPct": 10.59
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-03.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 69.7,
+          "yPct": 44.62,
+          "wPct": 26.34,
+          "hPct": 23.31
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-07.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 2.8,
+          "yPct": 55.07,
+          "wPct": 20.58,
+          "hPct": 18.17
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-01.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 25.89,
+          "yPct": 54.99,
+          "wPct": 40.71,
+          "hPct": 15.93
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-11.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 3.36,
+          "yPct": 74.48,
+          "wPct": 20.84,
+          "hPct": 8.9
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-10.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 26.82,
+          "yPct": 73.36,
+          "wPct": 35.91,
+          "hPct": 11.15
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-16.webp",
+          "width": 512,
+          "height": 384,
+          "isHero": false,
+          "xPct": 64.71,
+          "yPct": 69.9,
+          "wPct": 33.18,
+          "hPct": 14.6
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-17.webp",
+          "width": 322,
+          "height": 384,
+          "isHero": false,
+          "xPct": 1.08,
+          "yPct": 84.67,
+          "wPct": 14.51,
+          "hPct": 13.2
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-15.webp",
+          "width": 605,
+          "height": 807,
+          "isHero": false,
+          "xPct": 16.98,
+          "yPct": 84.51,
+          "wPct": 15.29,
+          "hPct": 14.41
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-09.webp",
+          "width": 786,
+          "height": 960,
+          "isHero": false,
+          "xPct": 33.65,
+          "yPct": 86.68,
+          "wPct": 25.3,
+          "hPct": 10.17
+        },
+        {
+          "src": "assets/img/spreads/slide-09/photo-12.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 60.35,
+          "yPct": 85.94,
+          "wPct": 37.83,
+          "hPct": 11.93
+        }
+      ]
+    },
+    {
+      "slide": 10,
+      "chapter": 5,
+      "kind": "spread",
+      "slug": "ch-05-on-the-pitch",
+      "title": "On the Pitch",
+      "subtitle": "Football & Green Field Glory",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-10/photo-14.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 3.52,
+          "yPct": 1.55,
+          "wPct": 36.43,
+          "hPct": 15.8
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-08.webp",
+          "width": 960,
+          "height": 593,
+          "isHero": false,
+          "xPct": 43.47,
+          "yPct": 1.59,
+          "wPct": 53.18,
+          "hPct": 16.74
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-01.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 3.52,
+          "yPct": 19.49,
+          "wPct": 51.24,
+          "hPct": 23.33
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-03.webp",
+          "width": 960,
+          "height": 649,
+          "isHero": false,
+          "xPct": 58.16,
+          "yPct": 20.72,
+          "wPct": 37.88,
+          "hPct": 12.42
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-04.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 56.58,
+          "yPct": 34.21,
+          "wPct": 21.24,
+          "hPct": 9.69
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-10.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 81.9,
+          "yPct": 34.21,
+          "wPct": 14.75,
+          "hPct": 15.89
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-13.webp",
+          "width": 960,
+          "height": 598,
+          "isHero": false,
+          "xPct": 4.76,
+          "yPct": 44.97,
+          "wPct": 58.54,
+          "hPct": 26.67
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-11.webp",
+          "width": 960,
+          "height": 640,
+          "isHero": false,
+          "xPct": 66.7,
+          "yPct": 45.25,
+          "wPct": 14.71,
+          "hPct": 6.67
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-05.webp",
+          "width": 732,
+          "height": 960,
+          "isHero": false,
+          "xPct": 69.53,
+          "yPct": 53.27,
+          "wPct": 25.3,
+          "hPct": 19.86
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-02.webp",
+          "width": 960,
+          "height": 722,
+          "isHero": false,
+          "xPct": 3.12,
+          "yPct": 72.62,
+          "wPct": 38.7,
+          "hPct": 13.33
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-09.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 43.47,
+          "yPct": 73.13,
+          "wPct": 25.01,
+          "hPct": 12.3
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-06.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 70.98,
+          "yPct": 75.89,
+          "wPct": 24.31,
+          "hPct": 20.12
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-07.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 2.09,
+          "yPct": 87.96,
+          "wPct": 37.56,
+          "hPct": 9.92
+        },
+        {
+          "src": "assets/img/spreads/slide-10/photo-12.webp",
+          "width": 615,
+          "height": 346,
+          "isHero": false,
+          "xPct": 41.82,
+          "yPct": 86.96,
+          "wPct": 26.66,
+          "hPct": 11.36
+        }
+      ]
+    },
+    {
+      "slide": 11,
+      "chapter": 6,
+      "kind": "spread",
+      "slug": "ch-06-classroom-celebrations",
+      "title": "Classroom Celebrations",
+      "subtitle": "Cake Cutting & Milestone Days",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-11/photo-07.webp",
+          "width": 1500,
+          "height": 1125,
+          "isHero": true,
+          "xPct": 5.37,
+          "yPct": 1.96,
+          "wPct": 89.31,
+          "hPct": 23.69
+        },
+        {
+          "src": "assets/img/spreads/slide-11/photo-10.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 3.46,
+          "yPct": 27.62,
+          "wPct": 44.56,
+          "hPct": 20.09
+        },
+        {
+          "src": "assets/img/spreads/slide-11/photo-01.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 52.03,
+          "yPct": 27.7,
+          "wPct": 44.35,
+          "hPct": 23.5
+        },
+        {
+          "src": "assets/img/spreads/slide-11/photo-02.webp",
+          "width": 960,
+          "height": 593,
+          "isHero": false,
+          "xPct": 2.79,
+          "yPct": 49.4,
+          "wPct": 43.4,
+          "hPct": 17.46
+        },
+        {
+          "src": "assets/img/spreads/slide-11/photo-03.webp",
+          "width": 960,
+          "height": 640,
+          "isHero": false,
+          "xPct": 48.83,
+          "yPct": 52.73,
+          "wPct": 48.62,
+          "hPct": 22.89
+        },
+        {
+          "src": "assets/img/spreads/slide-11/photo-04.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 3.46,
+          "yPct": 68.52,
+          "wPct": 38.67,
+          "hPct": 20.49
+        },
+        {
+          "src": "assets/img/spreads/slide-11/photo-05.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 43.47,
+          "yPct": 77.14,
+          "wPct": 18.94,
+          "hPct": 10.04
+        },
+        {
+          "src": "assets/img/spreads/slide-11/photo-06.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 37.63,
+          "yPct": 88.69,
+          "wPct": 24.8,
+          "hPct": 10.13
+        },
+        {
+          "src": "assets/img/spreads/slide-11/photo-08.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 64.32,
+          "yPct": 78.77,
+          "wPct": 33.79,
+          "hPct": 17.48
+        },
+        {
+          "src": "assets/img/spreads/slide-11/photo-09.webp",
+          "width": 960,
+          "height": 640,
+          "isHero": false,
+          "xPct": 3.46,
+          "yPct": 90.17,
+          "wPct": 32.27,
+          "hPct": 8.65
+        }
+      ]
+    },
+    {
+      "slide": 12,
+      "chapter": 7,
+      "kind": "spread",
+      "slug": "ch-07-green-campus-picnics",
+      "title": "Under the Trees",
+      "subtitle": "Lawn Gatherings & Shared Plates",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-12/photo-11.webp",
+          "width": 1500,
+          "height": 1125,
+          "isHero": true,
+          "xPct": 3.32,
+          "yPct": 2.14,
+          "wPct": 59.23,
+          "hPct": 26.12
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-01.webp",
+          "width": 1500,
+          "height": 1125,
+          "isHero": true,
+          "xPct": 35.29,
+          "yPct": 31.43,
+          "wPct": 62.81,
+          "hPct": 18.26
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-02.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 65.85,
+          "yPct": 2.14,
+          "wPct": 29.44,
+          "hPct": 15.6
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-08.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 2.19,
+          "yPct": 29.87,
+          "wPct": 30.75,
+          "hPct": 21.06
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-12.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 66.7,
+          "yPct": 18.79,
+          "wPct": 28.78,
+          "hPct": 11.59
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-13.webp",
+          "width": 461,
+          "height": 820,
+          "isHero": false,
+          "xPct": 3.32,
+          "yPct": 52.98,
+          "wPct": 27.6,
+          "hPct": 16.27
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-03.webp",
+          "width": 960,
+          "height": 540,
+          "isHero": false,
+          "xPct": 33.35,
+          "yPct": 50.93,
+          "wPct": 64.3,
+          "hPct": 18.32
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-06.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 2.19,
+          "yPct": 70.87,
+          "wPct": 17.86,
+          "hPct": 17.32
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-04.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 21.48,
+          "yPct": 71.09,
+          "wPct": 30.63,
+          "hPct": 13.39
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-09.webp",
+          "width": 960,
+          "height": 597,
+          "isHero": false,
+          "xPct": 53.54,
+          "yPct": 70.87,
+          "wPct": 44.11,
+          "hPct": 18.43
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-05.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 23.25,
+          "yPct": 86.32,
+          "wPct": 28.46,
+          "hPct": 12.02
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-07.webp",
+          "width": 960,
+          "height": 540,
+          "isHero": false,
+          "xPct": 2.19,
+          "yPct": 90.39,
+          "wPct": 19.23,
+          "hPct": 7.83
+        },
+        {
+          "src": "assets/img/spreads/slide-12/photo-10.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 53.75,
+          "yPct": 90.57,
+          "wPct": 41.39,
+          "hPct": 7.77
+        }
+      ]
+    },
+    {
+      "slide": 13,
+      "chapter": 8,
+      "kind": "spread",
+      "slug": "ch-08-coxs-bazar-tour",
+      "title": "Waves & Horizons",
+      "subtitle": "Coastal Trips & Study Tour",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-13/photo-01.webp",
+          "width": 1500,
+          "height": 844,
+          "isHero": true,
+          "xPct": 2.42,
+          "yPct": 2.01,
+          "wPct": 60.37,
+          "hPct": 19.4
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-02.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 64.32,
+          "yPct": 5.74,
+          "wPct": 32.64,
+          "hPct": 14.78
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-04.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 2.42,
+          "yPct": 23.28,
+          "wPct": 19.36,
+          "hPct": 12.43
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-03.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 23.08,
+          "yPct": 23.39,
+          "wPct": 40.79,
+          "hPct": 12.32
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-15.webp",
+          "width": 840,
+          "height": 533,
+          "isHero": false,
+          "xPct": 65.13,
+          "yPct": 23.39,
+          "wPct": 33.09,
+          "hPct": 12.39
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-05.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 2.42,
+          "yPct": 37.58,
+          "wPct": 32.7,
+          "hPct": 17.33
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-14.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 36.5,
+          "yPct": 38.44,
+          "wPct": 30.97,
+          "hPct": 20.14
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-06.webp",
+          "width": 960,
+          "height": 640,
+          "isHero": false,
+          "xPct": 68.84,
+          "yPct": 38.44,
+          "wPct": 28.81,
+          "hPct": 22.54
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-07.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 2.42,
+          "yPct": 56.78,
+          "wPct": 31.67,
+          "hPct": 11.49
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-13.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 35.73,
+          "yPct": 60.98,
+          "wPct": 37.89,
+          "hPct": 16.36
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-09.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 76.23,
+          "yPct": 63.87,
+          "wPct": 21.43,
+          "hPct": 12.83
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-08.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 2.42,
+          "yPct": 70.14,
+          "wPct": 30.18,
+          "hPct": 14.06
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-16.webp",
+          "width": 864,
+          "height": 704,
+          "isHero": false,
+          "xPct": 1.57,
+          "yPct": 86.07,
+          "wPct": 18.83,
+          "hPct": 10.84
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-12.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 21.78,
+          "yPct": 85.46,
+          "wPct": 13.5,
+          "hPct": 12.72
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-11.webp",
+          "width": 773,
+          "height": 960,
+          "isHero": false,
+          "xPct": 38.39,
+          "yPct": 79.74,
+          "wPct": 16.29,
+          "hPct": 17.82
+        },
+        {
+          "src": "assets/img/spreads/slide-13/photo-10.webp",
+          "width": 960,
+          "height": 600,
+          "isHero": false,
+          "xPct": 56.01,
+          "yPct": 79.74,
+          "wPct": 41.64,
+          "hPct": 16.14
+        }
+      ]
+    },
+    {
+      "slide": 14,
+      "chapter": 9,
+      "kind": "spread",
+      "slug": "ch-09-mentors-blueprint",
+      "title": "Architects of Our Blueprint",
+      "subtitle": "Mentors & Faculty of DIU CSE",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [
+        {
+          "text": "Behind every successful line of code and every completed project is a mentor who provided the blueprint. This image captures the essence of our academic journey at DIU: a collaborative environment where our teachers are more than just lecturers. They are the architects who help us build our technical foundations and the guides who help us navigate the complex landscape of modern technology.",
+          "xPct": 2.38,
+          "yPct": 35.95,
+          "wPct": 95.29,
+          "hPct": 6.95
+        }
+      ],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-14/photo-01.webp",
+          "width": 1500,
+          "height": 1125,
+          "isHero": true,
+          "xPct": 7.44,
+          "yPct": 3.72,
+          "wPct": 85.16,
+          "hPct": 31.42
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-11.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 2.38,
+          "yPct": 44.01,
+          "wPct": 47.48,
+          "hPct": 15.89
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-12.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 52.87,
+          "yPct": 44.57,
+          "wPct": 27.66,
+          "hPct": 12.74
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-10.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 82.86,
+          "yPct": 43.8,
+          "wPct": 15.48,
+          "hPct": 14.3
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-07.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 4.03,
+          "yPct": 61.01,
+          "wPct": 39.61,
+          "hPct": 18.97
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-04.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 50.03,
+          "yPct": 58.59,
+          "wPct": 30.22,
+          "hPct": 10.83
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-05.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 82.18,
+          "yPct": 58.99,
+          "wPct": 16.16,
+          "hPct": 11.5
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-02.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 44.55,
+          "yPct": 70.49,
+          "wPct": 15.02,
+          "hPct": 11.36
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-08.webp",
+          "width": 960,
+          "height": 473,
+          "isHero": false,
+          "xPct": 59.91,
+          "yPct": 71.68,
+          "wPct": 37.95,
+          "hPct": 14.5
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-03.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 4.03,
+          "yPct": 80.84,
+          "wPct": 33.24,
+          "hPct": 17.62
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-09.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 39.09,
+          "yPct": 83.37,
+          "wPct": 22.99,
+          "hPct": 13.63
+        },
+        {
+          "src": "assets/img/spreads/slide-14/photo-06.webp",
+          "width": 960,
+          "height": 722,
+          "isHero": false,
+          "xPct": 63.9,
+          "yPct": 87.37,
+          "wPct": 34.16,
+          "hPct": 11.09
+        }
+      ]
+    },
+    {
+      "slide": 15,
+      "chapter": 10,
+      "kind": "spread",
+      "slug": "ch-10-formal-days",
+      "title": "Formal Days & Defenses",
+      "subtitle": "Presentations, Suits & Sarees",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-15/photo-02.webp",
+          "width": 1500,
+          "height": 1125,
+          "isHero": true,
+          "xPct": 3.56,
+          "yPct": 19.99,
+          "wPct": 59.57,
+          "hPct": 18.85
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-06.webp",
+          "width": 1500,
+          "height": 1125,
+          "isHero": true,
+          "xPct": 21.9,
+          "yPct": 89.63,
+          "wPct": 75.0,
+          "hPct": 8.68
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-12.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 4.48,
+          "yPct": 2.1,
+          "wPct": 31.25,
+          "hPct": 15.76
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-13.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 37.78,
+          "yPct": 3.52,
+          "wPct": 26.88,
+          "hPct": 13.46
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-01.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 66.7,
+          "yPct": 3.52,
+          "wPct": 30.05,
+          "hPct": 12.92
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-03.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 65.51,
+          "yPct": 19.2,
+          "wPct": 32.43,
+          "hPct": 18.03
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-09.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 4.76,
+          "yPct": 41.24,
+          "wPct": 43.68,
+          "hPct": 23.15
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-08.webp",
+          "width": 512,
+          "height": 384,
+          "isHero": false,
+          "xPct": 51.22,
+          "yPct": 39.63,
+          "wPct": 45.54,
+          "hPct": 14.02
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-11.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 4.76,
+          "yPct": 65.67,
+          "wPct": 60.74,
+          "hPct": 21.76
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-05.webp",
+          "width": 600,
+          "height": 800,
+          "isHero": false,
+          "xPct": 52.92,
+          "yPct": 54.46,
+          "wPct": 9.53,
+          "hPct": 9.93
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-04.webp",
+          "width": 960,
+          "height": 608,
+          "isHero": false,
+          "xPct": 68.15,
+          "yPct": 56.06,
+          "wPct": 28.6,
+          "hPct": 17.51
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-10.webp",
+          "width": 451,
+          "height": 800,
+          "isHero": false,
+          "xPct": 70.22,
+          "yPct": 74.99,
+          "wPct": 25.06,
+          "hPct": 13.61
+        },
+        {
+          "src": "assets/img/spreads/slide-15/photo-07.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 2.28,
+          "yPct": 90.18,
+          "wPct": 17.96,
+          "hPct": 7.59
+        }
+      ]
+    },
+    {
+      "slide": 16,
+      "chapter": 11,
+      "kind": "spread",
+      "slug": "ch-11-wedding-night",
+      "title": "Lights & Celebration",
+      "subtitle": "Holud & Wedding Night Memories",
+      "background": "assets/img/textures/watercolor-2.webp",
+      "texts": [
+        {
+          "text": "Amid the lights, colors, and celebration of a beautiful wedding night, this moment captures more than just a photograph; it captures friendship, unity, and memories that time can never fade. From sharing classrooms and dreams to standing together in life’s special moments, these bonds have become a lifelong connection filled with laughter, support, and unforgettable stories.",
+          "xPct": 8.22,
+          "yPct": 30.11,
+          "wPct": 83.62,
+          "hPct": 9.87
+        }
+      ],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-16/photo-01.webp",
+          "width": 1500,
+          "height": 1114,
+          "isHero": true,
+          "xPct": 8.22,
+          "yPct": 2.76,
+          "wPct": 83.62,
+          "hPct": 26.46
+        },
+        {
+          "src": "assets/img/spreads/slide-16/photo-08.webp",
+          "width": 960,
+          "height": 700,
+          "isHero": false,
+          "xPct": 2.83,
+          "yPct": 42.12,
+          "wPct": 43.13,
+          "hPct": 17.28
+        },
+        {
+          "src": "assets/img/spreads/slide-16/photo-02.webp",
+          "width": 960,
+          "height": 540,
+          "isHero": false,
+          "xPct": 48.83,
+          "yPct": 42.12,
+          "wPct": 48.37,
+          "hPct": 18.21
+        },
+        {
+          "src": "assets/img/spreads/slide-16/photo-03.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 3.19,
+          "yPct": 61.1,
+          "wPct": 34.11,
+          "hPct": 18.08
+        },
+        {
+          "src": "assets/img/spreads/slide-16/photo-04.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 39.4,
+          "yPct": 62.7,
+          "wPct": 57.81,
+          "hPct": 22.09
+        },
+        {
+          "src": "assets/img/spreads/slide-16/photo-06.webp",
+          "width": 730,
+          "height": 548,
+          "isHero": false,
+          "xPct": 2.83,
+          "yPct": 80.86,
+          "wPct": 35.83,
+          "hPct": 17.38
+        },
+        {
+          "src": "assets/img/spreads/slide-16/photo-07.webp",
+          "width": 720,
+          "height": 960,
+          "isHero": false,
+          "xPct": 41.05,
+          "yPct": 87.16,
+          "wPct": 17.91,
+          "hPct": 11.64
+        },
+        {
+          "src": "assets/img/spreads/slide-16/photo-05.webp",
+          "width": 960,
+          "height": 540,
+          "isHero": false,
+          "xPct": 60.67,
+          "yPct": 87.16,
+          "wPct": 36.17,
+          "hPct": 11.5
+        }
+      ]
+    },
+    {
+      "slide": 17,
+      "chapter": 12,
+      "kind": "spread",
+      "slug": "ch-12-midnight-tours",
+      "title": "Midnight Tours",
+      "subtitle": "City Lights, Metro & Empty Streets",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [
+        {
+          "text": "Some of the best university memories were never planned in classrooms, but created during midnight tours, empty streets, shared laughter, and long conversations under city lights. These late-night adventures were more than simple outings; they became moments of freedom, friendship, and unforgettable bonding that turned ordinary nights into stories we will remember for a lifetime.",
+          "xPct": 10.12,
+          "yPct": 35.57,
+          "wPct": 79.94,
+          "hPct": 9.87
+        }
+      ],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-17/photo-01.webp",
+          "width": 1210,
+          "height": 908,
+          "isHero": true,
+          "xPct": 9.99,
+          "yPct": 4.46,
+          "wPct": 80.07,
+          "hPct": 29.49
+        },
+        {
+          "src": "assets/img/spreads/slide-17/photo-02.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 3.35,
+          "yPct": 47.4,
+          "wPct": 30.97,
+          "hPct": 14.53
+        },
+        {
+          "src": "assets/img/spreads/slide-17/photo-03.webp",
+          "width": 960,
+          "height": 718,
+          "isHero": false,
+          "xPct": 35.93,
+          "yPct": 47.4,
+          "wPct": 26.29,
+          "hPct": 17.51
+        },
+        {
+          "src": "assets/img/spreads/slide-17/photo-07.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 64.32,
+          "yPct": 47.4,
+          "wPct": 32.14,
+          "hPct": 17.03
+        },
+        {
+          "src": "assets/img/spreads/slide-17/photo-04.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 3.35,
+          "yPct": 62.99,
+          "wPct": 32.58,
+          "hPct": 17.26
+        },
+        {
+          "src": "assets/img/spreads/slide-17/photo-08.webp",
+          "width": 820,
+          "height": 615,
+          "isHero": false,
+          "xPct": 37.45,
+          "yPct": 66.87,
+          "wPct": 31.96,
+          "hPct": 12.63
+        },
+        {
+          "src": "assets/img/spreads/slide-17/photo-09.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 70.93,
+          "yPct": 66.78,
+          "wPct": 25.53,
+          "hPct": 12.19
+        },
+        {
+          "src": "assets/img/spreads/slide-17/photo-06.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 3.35,
+          "yPct": 82.22,
+          "wPct": 43.72,
+          "hPct": 16.21
+        },
+        {
+          "src": "assets/img/spreads/slide-17/photo-05.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 48.07,
+          "yPct": 81.32,
+          "wPct": 47.99,
+          "hPct": 15.98
+        }
+      ]
+    },
+    {
+      "slide": 18,
+      "chapter": 13,
+      "kind": "spread",
+      "slug": "ch-13-atrium-echoes",
+      "title": "Atrium Echoes",
+      "subtitle": "Candid Frames Around Campus",
+      "background": "assets/img/textures/watercolor-1.webp",
+      "texts": [],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-18/photo-09.webp",
+          "width": 1210,
+          "height": 908,
+          "isHero": true,
+          "xPct": 4.69,
+          "yPct": 3.06,
+          "wPct": 62.01,
+          "hPct": 20.65
+        },
+        {
+          "src": "assets/img/spreads/slide-18/photo-02.webp",
+          "width": 960,
+          "height": 640,
+          "isHero": false,
+          "xPct": 70.71,
+          "yPct": 2.78,
+          "wPct": 25.92,
+          "hPct": 21.21
+        },
+        {
+          "src": "assets/img/spreads/slide-18/photo-08.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 4.83,
+          "yPct": 26.21,
+          "wPct": 42.42,
+          "hPct": 16.14
+        },
+        {
+          "src": "assets/img/spreads/slide-18/photo-05.webp",
+          "width": 605,
+          "height": 807,
+          "isHero": false,
+          "xPct": 50.03,
+          "yPct": 27.53,
+          "wPct": 10.44,
+          "hPct": 15.08
+        },
+        {
+          "src": "assets/img/spreads/slide-18/photo-04.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 63.27,
+          "yPct": 25.84,
+          "wPct": 33.36,
+          "hPct": 17.68
+        },
+        {
+          "src": "assets/img/spreads/slide-18/photo-10.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 4.22,
+          "yPct": 44.3,
+          "wPct": 46.02,
+          "hPct": 18.99
+        },
+        {
+          "src": "assets/img/spreads/slide-18/photo-03.webp",
+          "width": 807,
+          "height": 605,
+          "isHero": false,
+          "xPct": 53.27,
+          "yPct": 44.3,
+          "wPct": 44.32,
+          "hPct": 19.41
+        },
+        {
+          "src": "assets/img/spreads/slide-18/photo-11.webp",
+          "width": 960,
+          "height": 758,
+          "isHero": false,
+          "xPct": 4.22,
+          "yPct": 64.69,
+          "wPct": 47.21,
+          "hPct": 16.68
+        },
+        {
+          "src": "assets/img/spreads/slide-18/photo-01.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 54.83,
+          "yPct": 66.07,
+          "wPct": 42.45,
+          "hPct": 17.49
+        },
+        {
+          "src": "assets/img/spreads/slide-18/photo-06.webp",
+          "width": 960,
+          "height": 720,
+          "isHero": false,
+          "xPct": 5.81,
+          "yPct": 82.78,
+          "wPct": 42.84,
+          "hPct": 16.21
+        },
+        {
+          "src": "assets/img/spreads/slide-18/photo-07.webp",
+          "width": 960,
+          "height": 432,
+          "isHero": false,
+          "xPct": 51.27,
+          "yPct": 84.36,
+          "wPct": 44.01,
+          "hPct": 13.99
+        }
+      ]
+    },
+    {
+      "slide": 19,
+      "chapter": null,
+      "kind": "reflection",
+      "slug": "closing-reflection",
+      "title": "From Hello World to Final Deployment",
+      "subtitle": "Closing Reflection · Batch 62_F",
+      "background": "assets/img/textures/watercolor-3.webp",
+      "texts": [
+        {
+          "text": "The journey of CSE Batch 62F is a narrative written in both lines of code and lifelong memories. We began as a collection of individual \"variables\" in our first classroom at DIU, uncertain of the challenges ahead but eager to build something meaningful. Over the years, through the rigors of engineering labs and the laughter of our picnic gatherings under sprawling trees, we evolved into a unified system—a brotherhood defined by persistence and shared ambition. Our mentors provided the logic and the blueprint, but it was our collective spirit that turned every \"bug\" into a breakthrough. As we transition from the \"Hello World\" of our first day to the final deployment into our careers, we carry with us more than just a degree; we carry a legacy of unity that will remain long after the final class has ended.",
+          "xPct": 62.53,
+          "yPct": 51.23,
+          "wPct": 33.76,
+          "hPct": 47.1
+        },
+        {
+          "text": "CSE Batch 62_F of Daffodil International University was never just a batch; it became a family built through shared struggles, achievements, laughter, and unforgettable memories. From nervous first classes to confident final-year presentations, we grew together through coding nights, lab tasks, contests, tours, picnics, and countless moments that shaped our university life. Beyond the assignments and projects, the strongest thing we created was the bond between us. As we step into different paths and careers, the memories, friendship, and spirit of 62_F will always remain a meaningful chapter of our lives.",
+          "xPct": 4.27,
+          "yPct": 76.47,
+          "wPct": 54.69,
+          "hPct": 18.79
+        }
+      ],
+      "photos": [
+        {
+          "src": "assets/img/spreads/slide-19/photo-01.webp",
+          "width": 768,
+          "height": 432,
+          "isHero": false,
+          "xPct": 4.76,
+          "yPct": 2.48,
+          "wPct": 51.81,
+          "hPct": 27.32
+        },
+        {
+          "src": "assets/img/spreads/slide-19/photo-05.webp",
+          "width": 615,
+          "height": 461,
+          "isHero": false,
+          "xPct": 61.14,
+          "yPct": 2.48,
+          "wPct": 35.16,
+          "hPct": 14.6
+        },
+        {
+          "src": "assets/img/spreads/slide-19/photo-03.webp",
+          "width": 615,
+          "height": 461,
+          "isHero": false,
+          "xPct": 61.2,
+          "yPct": 19.24,
+          "wPct": 35.1,
+          "hPct": 14.78
+        },
+        {
+          "src": "assets/img/spreads/slide-19/photo-04.webp",
+          "width": 820,
+          "height": 615,
+          "isHero": false,
+          "xPct": 4.76,
+          "yPct": 32.05,
+          "wPct": 51.81,
+          "hPct": 18.4
+        },
+        {
+          "src": "assets/img/spreads/slide-19/photo-06.webp",
+          "width": 512,
+          "height": 384,
+          "isHero": false,
+          "xPct": 58.96,
+          "yPct": 36.16,
+          "wPct": 38.66,
+          "hPct": 13.29
+        },
+        {
+          "src": "assets/img/spreads/slide-19/photo-02.webp",
+          "width": 820,
+          "height": 461,
+          "isHero": false,
+          "xPct": 4.27,
+          "yPct": 52.68,
+          "wPct": 54.69,
+          "hPct": 21.74
+        }
+      ]
+    }
+  ],
+  "finale": {
+    "slide": 20,
+    "title": "The End",
+    "crest": "assets/img/crest-62f.png",
+    "qrImage": "assets/img/youtube-qr.png",
+    "youtubeLabel": "Youtube Link",
+    "youtubeUrl": "https://www.youtube.com/@DIUCSE62_F",
+    "background": "assets/img/textures/watercolor-3.webp"
+  }
+}

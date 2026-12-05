@@ -1,0 +1,447 @@
+{
+  "width": 1491,
+  "height": 1735,
+  "count": 44,
+  "hotspots": [
+    {
+      "id": 1,
+      "slug": "mst-sumaya-akter",
+      "name": "Mst Sumaya Akter",
+      "hometown": "Natore, Gurudaspur.",
+      "xPct": 8.38,
+      "yPct": 0.81,
+      "wPct": 11.6,
+      "hPct": 9.57
+    },
+    {
+      "id": 2,
+      "slug": "shohely-islam",
+      "name": "Shohely Islam",
+      "hometown": "Faridpur Sadar, Faridpur.",
+      "xPct": 20.25,
+      "yPct": 1.61,
+      "wPct": 11.74,
+      "hPct": 9.63
+    },
+    {
+      "id": 3,
+      "slug": "taziruna-akter-tanni",
+      "name": "Taziruna Akter Tanni",
+      "hometown": "Tongi,Gazipur.",
+      "xPct": 32.39,
+      "yPct": 0.81,
+      "wPct": 11.4,
+      "hPct": 9.39
+    },
+    {
+      "id": 4,
+      "slug": "faria-hossain",
+      "name": "Faria Hossain",
+      "hometown": "Namazghor Cross Lane, Bogura.",
+      "xPct": 44.6,
+      "yPct": 1.61,
+      "wPct": 10.8,
+      "hPct": 8.82
+    },
+    {
+      "id": 5,
+      "slug": "mahbuba-haque",
+      "name": "Mahbuba Haque",
+      "hometown": "Tongi, Gazipur.",
+      "xPct": 56.0,
+      "yPct": 0.81,
+      "wPct": 12.01,
+      "hPct": 9.91
+    },
+    {
+      "id": 6,
+      "slug": "jayshri-ghosh",
+      "name": "Jayshri Ghosh",
+      "hometown": "Daudkandi, Cumilla.",
+      "xPct": 68.28,
+      "yPct": 1.61,
+      "wPct": 11.27,
+      "hPct": 9.22
+    },
+    {
+      "id": 7,
+      "slug": "noor-e-jannat-tasfi",
+      "name": "Noor-E- Jannat Tasfi",
+      "hometown": "Tongi,Gazipur.",
+      "xPct": 79.95,
+      "yPct": 0.81,
+      "wPct": 11.87,
+      "hPct": 9.74
+    },
+    {
+      "id": 8,
+      "slug": "imran-munshi",
+      "name": "Imran Munshi",
+      "hometown": "Chandpur, Machihata,Brahmanbaria.",
+      "xPct": 4.16,
+      "yPct": 16.83,
+      "wPct": 15.76,
+      "hPct": 9.68
+    },
+    {
+      "id": 9,
+      "slug": "tanzid-ahmed-topu",
+      "name": "Tanzid Ahmed Topu",
+      "hometown": "Munshiganj, Dhaka.",
+      "xPct": 16.43,
+      "yPct": 17.64,
+      "wPct": 13.55,
+      "hPct": 10.14
+    },
+    {
+      "id": 10,
+      "slug": "kazi-md-naimur-rahman",
+      "name": "Kazi Md. Naimur Rahman",
+      "hometown": "Adarsha Sadar, Cumilla.",
+      "xPct": 28.64,
+      "yPct": 16.83,
+      "wPct": 11.6,
+      "hPct": 9.57
+    },
+    {
+      "id": 11,
+      "slug": "md-faysal-hossan",
+      "name": "Md. Faysal Hossan",
+      "hometown": "Rajbari Sadar, Rajbari.",
+      "xPct": 39.03,
+      "yPct": 17.64,
+      "wPct": 13.15,
+      "hPct": 10.89
+    },
+    {
+      "id": 12,
+      "slug": "abdullah-al-momin-tarek",
+      "name": "Abdullah Al Momin Tarek",
+      "hometown": "Mirzapur, Tangail",
+      "xPct": 50.64,
+      "yPct": 16.83,
+      "wPct": 12.34,
+      "hPct": 10.2
+    },
+    {
+      "id": 13,
+      "slug": "sifat-sami-badhon",
+      "name": "Sifat Sami Badhon",
+      "hometown": "Barishal, Gournadi,Asokathi",
+      "xPct": 61.5,
+      "yPct": 17.64,
+      "wPct": 13.08,
+      "hPct": 10.84
+    },
+    {
+      "id": 14,
+      "slug": "md-sabbir-hosen",
+      "name": "MD Sabbir Hosen",
+      "hometown": "Bakerganj, Barishal.",
+      "xPct": 73.17,
+      "yPct": 16.83,
+      "wPct": 12.07,
+      "hPct": 9.97
+    },
+    {
+      "id": 15,
+      "slug": "shakil-uz-zaman",
+      "name": "Shakil Uz Zaman",
+      "hometown": "Shaplachottor, Rangpur.",
+      "xPct": 84.31,
+      "yPct": 17.64,
+      "wPct": 12.21,
+      "hPct": 10.09
+    },
+    {
+      "id": 16,
+      "slug": "md-zamirul-islam-reyad",
+      "name": "Md. Zamirul Islam Reyad",
+      "hometown": "Mallikhati, Natore, Rajshahi",
+      "xPct": 8.05,
+      "yPct": 32.97,
+      "wPct": 12.41,
+      "hPct": 10.26
+    },
+    {
+      "id": 17,
+      "slug": "mirza-anonno-probokta",
+      "name": "Mirza Anonno Probokta",
+      "hometown": "Rajendropur, Gazipur Sadar.",
+      "xPct": 20.12,
+      "yPct": 33.78,
+      "wPct": 11.94,
+      "hPct": 9.86
+    },
+    {
+      "id": 18,
+      "slug": "g-m-rahul",
+      "name": "G M Rahul",
+      "hometown": "Kaliganj, Satkhira, Khulna.",
+      "xPct": 31.99,
+      "yPct": 32.97,
+      "wPct": 12.14,
+      "hPct": 10.03
+    },
+    {
+      "id": 19,
+      "slug": "riaz-ahmed",
+      "name": "RIAZ AHMED",
+      "hometown": "Singga, Pabna Sador",
+      "xPct": 43.46,
+      "yPct": 33.78,
+      "wPct": 13.08,
+      "hPct": 10.84
+    },
+    {
+      "id": 20,
+      "slug": "md-rasel-molla",
+      "name": "Md. Rasel Molla",
+      "hometown": "Digholia, Khulna.",
+      "xPct": 55.67,
+      "yPct": 32.97,
+      "wPct": 12.47,
+      "hPct": 10.32
+    },
+    {
+      "id": 21,
+      "slug": "tonay-kumar-kundu",
+      "name": "Tonay Kumar kundu",
+      "hometown": "Isakhada, Magura, Khulna.",
+      "xPct": 68.28,
+      "yPct": 33.78,
+      "wPct": 11.27,
+      "hPct": 9.05
+    },
+    {
+      "id": 22,
+      "slug": "remon-hassan",
+      "name": "Remon Hassan",
+      "hometown": "Kabirpur, Savar, Dhaka.",
+      "xPct": 78.94,
+      "yPct": 32.97,
+      "wPct": 13.75,
+      "hPct": 9.63
+    },
+    {
+      "id": 23,
+      "slug": "md-imran",
+      "name": "Md. Imran",
+      "hometown": "Jhalakathi, Barishal.",
+      "xPct": 6.04,
+      "yPct": 49.11,
+      "wPct": 11.87,
+      "hPct": 9.8
+    },
+    {
+      "id": 24,
+      "slug": "abdullah-bin-faruk",
+      "name": "Abdullah Bin Faruk",
+      "hometown": "Mirpur-14, Dhaka.",
+      "xPct": 16.9,
+      "yPct": 49.91,
+      "wPct": 12.68,
+      "hPct": 9.86
+    },
+    {
+      "id": 25,
+      "slug": "sudipto-kumar-mitra",
+      "name": "Sudipto Kumar Mitra",
+      "hometown": "Patuakhali, Barisal.",
+      "xPct": 27.23,
+      "yPct": 49.11,
+      "wPct": 14.35,
+      "hPct": 8.53
+    },
+    {
+      "id": 26,
+      "slug": "md-akibur-rahman",
+      "name": "Md. Akibur Rahman",
+      "hometown": "Kaliganj, Satkhira, Khulna.",
+      "xPct": 37.16,
+      "yPct": 49.91,
+      "wPct": 16.97,
+      "hPct": 9.68
+    },
+    {
+      "id": 27,
+      "slug": "kazi-fahim-abrar",
+      "name": "Kazi Fahim Abrar",
+      "hometown": "Kanaikhali, Natore Sadar.",
+      "xPct": 51.11,
+      "yPct": 49.11,
+      "wPct": 11.4,
+      "hPct": 9.34
+    },
+    {
+      "id": 28,
+      "slug": "md-humaun-kabir",
+      "name": "Md. Humaun Kabir",
+      "hometown": "Charghut , Rajshahi",
+      "xPct": 61.57,
+      "yPct": 49.91,
+      "wPct": 12.88,
+      "hPct": 10.72
+    },
+    {
+      "id": 29,
+      "slug": "ifath-rahman-tushar",
+      "name": "Ifath Rahman Tushar",
+      "hometown": "Feni, Chittagong.",
+      "xPct": 72.97,
+      "yPct": 49.11,
+      "wPct": 12.47,
+      "hPct": 10.26
+    },
+    {
+      "id": 30,
+      "slug": "md-anisur-rahman",
+      "name": "Md. Anisur Rahman",
+      "hometown": "Sakhipur, Tangail.",
+      "xPct": 84.44,
+      "yPct": 49.91,
+      "wPct": 12.01,
+      "hPct": 9.91
+    },
+    {
+      "id": 31,
+      "slug": "bishwajit-das",
+      "name": "Bishwajit Das",
+      "hometown": "Sarail, Brahmanbaria.",
+      "xPct": 7.98,
+      "yPct": 65.24,
+      "wPct": 12.47,
+      "hPct": 10.32
+    },
+    {
+      "id": 32,
+      "slug": "uday-krishno-sarker",
+      "name": "Uday Krishno Sarker",
+      "hometown": "Ghoraghat, Dinajpur, Rangpur",
+      "xPct": 19.45,
+      "yPct": 66.05,
+      "wPct": 13.41,
+      "hPct": 9.45
+    },
+    {
+      "id": 33,
+      "slug": "saifuddin-sagor",
+      "name": "Saifuddin Sagor",
+      "hometown": "Hajigonj, Chandpur.",
+      "xPct": 31.79,
+      "yPct": 65.24,
+      "wPct": 12.61,
+      "hPct": 10.37
+    },
+    {
+      "id": 34,
+      "slug": "md-naymul-hasan-shanto",
+      "name": "Md Naymul Hasan Shanto",
+      "hometown": "Hajigonj, Chandpur.",
+      "xPct": 43.66,
+      "yPct": 66.05,
+      "wPct": 12.68,
+      "hPct": 10.43
+    },
+    {
+      "id": 35,
+      "slug": "md-shahria-jaman-bijoy",
+      "name": "Md. Shahria Jaman Bijoy",
+      "hometown": "Titpollaya, Jamalpur sadar.",
+      "xPct": 56.14,
+      "yPct": 65.24,
+      "wPct": 11.6,
+      "hPct": 9.57
+    },
+    {
+      "id": 36,
+      "slug": "anm-reazul-islam",
+      "name": "ANM Reazul Islam",
+      "hometown": "Magura, Khulna.",
+      "xPct": 67.54,
+      "yPct": 66.05,
+      "wPct": 12.68,
+      "hPct": 10.43
+    },
+    {
+      "id": 37,
+      "slug": "md-rakibur-rahman-antor",
+      "name": "Md. Rakibur Rahman Antor",
+      "hometown": "Polashbari, Rangpur",
+      "xPct": 79.88,
+      "yPct": 65.24,
+      "wPct": 11.87,
+      "hPct": 9.74
+    },
+    {
+      "id": 38,
+      "slug": "md-parvez-mosharraf",
+      "name": "Md. Parvez Mosharraf",
+      "hometown": "Kushtia, Khulna.",
+      "xPct": 8.18,
+      "yPct": 81.38,
+      "wPct": 11.94,
+      "hPct": 9.8
+    },
+    {
+      "id": 39,
+      "slug": "sazzad-hossain",
+      "name": "SAZZAD HOSSAIN",
+      "hometown": "Khilgaon, Dhaka",
+      "xPct": 19.85,
+      "yPct": 82.19,
+      "wPct": 12.47,
+      "hPct": 10.37
+    },
+    {
+      "id": 40,
+      "slug": "angkur-saha",
+      "name": "Angkur Saha",
+      "hometown": "Thanapara, Tangail Sadar.",
+      "xPct": 31.52,
+      "yPct": 81.38,
+      "wPct": 13.15,
+      "hPct": 8.99
+    },
+    {
+      "id": 41,
+      "slug": "md-asiful-islam",
+      "name": "Md. Asiful Islam",
+      "hometown": "Bank Town, Savar.",
+      "xPct": 43.8,
+      "yPct": 82.19,
+      "wPct": 12.34,
+      "hPct": 10.2
+    },
+    {
+      "id": 42,
+      "slug": "bijoy-sarkar",
+      "name": "Bijoy Sarkar",
+      "hometown": "Jamgora, Ashulia.",
+      "xPct": 55.53,
+      "yPct": 81.38,
+      "wPct": 12.81,
+      "hPct": 10.32
+    },
+    {
+      "id": 43,
+      "slug": "subroto-sarker",
+      "name": "Subroto Sarker",
+      "hometown": "Magura, Khulna",
+      "xPct": 67.74,
+      "yPct": 82.19,
+      "wPct": 12.34,
+      "hPct": 10.26
+    },
+    {
+      "id": 44,
+      "slug": "himel-sarker",
+      "name": "Himel Sarker",
+      "hometown": "Sirajganj",
+      "xPct": 79.48,
+      "yPct": 81.38,
+      "wPct": 12.74,
+      "hPct": 10.55
+    }
+  ]
+}

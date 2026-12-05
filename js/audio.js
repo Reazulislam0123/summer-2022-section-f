@@ -1,6 +1,7 @@
 /**
  * Background music playlist controller for the Section-F yearbook.
- * Starts playback on the user's first tap of the opening crest logo or open button.
+ * Starts playback on the user's first tap of the opening crest logo.
+ * Automatically pauses when switching away and resumes when returning to the tab.
  */
 export class BackgroundMusic {
   constructor({ tracks, volume = 0.45, onChange } = {}) {
@@ -10,6 +11,7 @@ export class BackgroundMusic {
     this.index = 0;
     this.started = false;
     this.isPlaying = false;
+    this._pausedByVisibility = false;
     this._consecutiveErrors = 0;
     this.onChange = typeof onChange === 'function' ? onChange : () => {};
 
@@ -42,6 +44,26 @@ export class BackgroundMusic {
         this.onChange(this.getState());
       }
     });
+
+    this._onVisibilityChange = () => {
+      if (document.hidden) {
+        this._pauseForVisibility();
+      } else {
+        this._resumeFromVisibility();
+      }
+    };
+    this._onPageHide = () => {
+      this._pauseForVisibility();
+    };
+    this._onPageShow = () => {
+      if (!document.hidden) {
+        this._resumeFromVisibility();
+      }
+    };
+
+    document.addEventListener('visibilitychange', this._onVisibilityChange);
+    window.addEventListener('pagehide', this._onPageHide);
+    window.addEventListener('pageshow', this._onPageShow);
   }
 
   getState() {
@@ -70,9 +92,10 @@ export class BackgroundMusic {
       return;
     }
     if (this.audio.paused) {
+      this._pausedByVisibility = false;
       this._playCurrent();
     } else {
-      this.audio.pause();
+      this.pause();
     }
   }
 
@@ -84,7 +107,36 @@ export class BackgroundMusic {
     this._playCurrent();
   }
 
+  pause() {
+    this._pausedByVisibility = false;
+    if (!this.audio.paused) {
+      this.audio.pause();
+    }
+    this.isPlaying = false;
+    this.onChange(this.getState());
+  }
+
+  _pauseForVisibility() {
+    if (this.started && (!this.audio.paused || this.isPlaying)) {
+      this._pausedByVisibility = true;
+      if (!this.audio.paused) {
+        this.audio.pause();
+      }
+      this.isPlaying = false;
+      this.onChange(this.getState());
+    }
+  }
+
+  _resumeFromVisibility() {
+    if (this._pausedByVisibility && this.started && !document.hidden) {
+      this._pausedByVisibility = false;
+      this._playCurrent();
+    }
+  }
+
   _playCurrent() {
+    if (document.hidden) return;
+    this._pausedByVisibility = false;
     this.onChange(this.getState());
     const playPromise = this.audio.play();
     if (playPromise && typeof playPromise.catch === 'function') {
@@ -96,6 +148,9 @@ export class BackgroundMusic {
   }
 
   destroy() {
+    document.removeEventListener('visibilitychange', this._onVisibilityChange);
+    window.removeEventListener('pagehide', this._onPageHide);
+    window.removeEventListener('pageshow', this._onPageShow);
     this.audio.pause();
     this.audio.removeAttribute('src');
     this.audio.load();

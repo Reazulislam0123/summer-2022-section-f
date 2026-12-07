@@ -112,6 +112,35 @@ async function boot() {
   const musicToggle = document.getElementById('music-toggle');
   const musicNext = document.getElementById('music-next');
   const musicLabel = document.getElementById('music-label');
+  const shareCornerBtn = document.getElementById('qb-share');
+  const infoCorner = document.getElementById('info-corner');
+  const infoBtn = document.getElementById('info-btn');
+  const infoPopover = document.getElementById('info-popover');
+
+  const setInfoOpen = (open) => {
+    if (!infoPopover || !infoBtn) return;
+    infoPopover.hidden = !open;
+    infoBtn.setAttribute('aria-expanded', String(open));
+  };
+
+  infoBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setInfoOpen(infoPopover?.hidden ?? true);
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!infoPopover || infoPopover.hidden) return;
+    if (infoCorner && !infoCorner.contains(e.target)) {
+      setInfoOpen(false);
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && infoPopover && !infoPopover.hidden) {
+      setInfoOpen(false);
+      infoBtn?.focus({ preventScroll: true });
+    }
+  });
 
   const bgMusic = new BackgroundMusic({
     tracks: ['audio/1.mp3', 'audio/2.mp3', 'audio/3.mp3'],
@@ -141,6 +170,8 @@ async function boot() {
     loadingEl.setAttribute('aria-hidden', 'true');
     if (rail) rail.classList.add('is-ready');
     if (musicBar) musicBar.classList.add('is-ready');
+    if (shareCornerBtn) shareCornerBtn.classList.add('is-ready');
+    if (infoCorner) infoCorner.classList.add('is-ready');
     lenis.start();
     wc.resize();
     const urlStudent = directory?.getStudentFromUrl();
